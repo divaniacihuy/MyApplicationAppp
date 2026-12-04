@@ -38,6 +38,7 @@ Aplikasi profil sederhana yang dibuat menggunakan **Compose Multiplatform**. Apl
 ### Android
 
 ![Screenshot Android](Screenshotpinky.png)
+![Screenshot Android](Screenshotdarkpink.png)
 
 ## Cara Menjalankan
 
